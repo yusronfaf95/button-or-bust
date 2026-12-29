@@ -49,8 +49,6 @@ Screenshot staging: `game/index.html?shot=match|bracket|drills|final`
 (last-stone decider, bracket, drill board, champion). The
 `screenshots` GitHub workflow renders them at 1280×720 on push.
 
-<!-- make.fun badges: add once the campaign kit assigns this entry's slug:
-[![make.fun](https://make.fun/badge/<campaign>.svg)](https://make.fun/bounty/<campaign>)
-![rank](https://make.fun/badge/<campaign>/<user>/button-or-bust/rank.svg)
-![reward](https://make.fun/badge/<campaign>/<user>/button-or-bust/reward.svg)
--->
+[![make.fun · best-curling-game-20261228-2125](https://make.fun/badge/best-curling-game-20261228-2125.svg)](https://make.fun/bounty/best-curling-game-20261228-2125?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
+[![rank](https://make.fun/badge/best-curling-game-20261228-2125/yusronfaf95/button-or-bust/rank.svg)](https://make.fun/bounty/best-curling-game-20261228-2125/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
+[![reward](https://make.fun/badge/best-curling-game-20261228-2125/yusronfaf95/button-or-bust/reward.svg)](https://make.fun/bounty/best-curling-game-20261228-2125?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
